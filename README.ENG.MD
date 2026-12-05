@@ -76,4 +76,5 @@ Welcome to **SECRET HOLLOWS** — the hidden two-volume expansion of the **CODE 
 
 ---
 `CRC-CHK: 0x0032  //  STATUS: SECRET_HOLLOWS_COMPLETE (50/100)`  
-*"At the bottom of the Abyss lies Singularity..."*
+*"The exit is found, yet the corridors continue..."*  
+*"At the very bottom of the Abyss lies the entrance to DEEP CORE ARCHIVE..."*
